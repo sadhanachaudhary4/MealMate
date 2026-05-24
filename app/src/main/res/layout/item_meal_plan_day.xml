@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Day Header (Date and Expand/Collapse Icon) -->
+        <LinearLayout
+            android:id="@+id/dayHeaderLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@color/accent"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/dayTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Monday, Mar 24"
+                android:textSize="18sp"
+                android:textColor="@color/text_primary"
+                android:fontFamily="@font/poppins_bold" />
+
+            <ImageView
+                android:id="@+id/expandIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/chevron_right_24"
+                app:tint="@color/primary" />
+        </LinearLayout>
+
+        <!-- Message when no recipes are available -->
+        <TextView
+            android:id="@+id/noRecipesTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No recipes planned for this day"
+            android:textAlignment="center"
+            android:padding="16dp"
+            android:textColor="@color/text_primary"
+            android:visibility="gone" />
+
+        <!-- Nested RecyclerView for Recipes -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recipesRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

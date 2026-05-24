@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Logo and MealMate Text -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/logoImageView"
+                android:layout_width="40dp"
+                android:layout_height="30dp"
+                android:src="@drawable/logo"
+                android:layout_marginTop="-5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MealMate"
+                android:textSize="24sp"
+                android:textColor="@color/primary"
+                android:fontFamily="@font/poppins_bold"
+                android:layout_marginStart="10dp" />
+        </LinearLayout>
+
+
+        <!-- FAB, Search Bar, and Favorite Button in Horizontal Line -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="16dp">
+            <!-- Floating Action Button -->
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/fab"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/add_24"
+                android:backgroundTint="@color/primary"
+                android:layout_marginStart="8dp"
+                app:fabSize="mini" />
+            <!-- Search Bar -->
+            <LinearLayout
+                android:id="@+id/searchLayout"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:orientation="horizontal"
+                android:background="@drawable/edit_text_background"
+                android:padding="8dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/search_24"
+                    app:tint="@color/primary_dark" />
+
+                <EditText
+                    android:id="@+id/searchBar"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:hint="Search recipes..."
+                    android:background="@android:color/transparent"
+                    android:paddingStart="8dp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text" />
+            </LinearLayout>
+
+
+
+            <!-- Favorite Button -->
+            <ImageButton
+                android:id="@+id/favoriteButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/outline_favorite_border_24"
+                android:background="@android:color/transparent"
+                android:layout_marginStart="8dp"
+                app:tint="@color/primary" />
+        </LinearLayout>
+
+        <!-- Category Section -->
+        <TextView
+            android:id="@+id/categoryTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Categories"
+            android:textSize="20sp"
+            android:textColor="@color/primary"
+            android:fontFamily="@font/poppins_bold" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/categoryRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal" />
+
+        <!-- Recently Added Section -->
+        <TextView
+            android:id="@+id/recentlyAddedTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Recently Added"
+            android:textSize="20sp"
+            android:textColor="@color/primary"
+            android:fontFamily="@font/poppins_bold" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recentlyAddedRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal" />
+
+        <TextView
+            android:id="@+id/viewAllRecent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:text="View All"
+            android:textColor="@color/primary_light"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="5dp" />
+
+        <!-- Explore Section -->
+        <TextView
+            android:id="@+id/exploreTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Explore Recipes"
+            android:textSize="20sp"
+            android:textColor="@color/primary"
+            android:fontFamily="@font/poppins_bold" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/exploreRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal" />
+
+        <TextView
+            android:id="@+id/viewAllExplore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:text="View All"
+            android:textColor="@color/primary_light"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="5dp" />
+    </LinearLayout>
+</ScrollView>

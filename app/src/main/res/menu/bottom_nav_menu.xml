@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/exploreFragment"
+        android:icon="@drawable/ic_explore_selector"
+        android:title="Explore" />
+    <item
+        android:id="@+id/mealPlanFragment"
+        android:icon="@drawable/ic_meal_plan_selector"
+        android:title="Meal Plan" />
+    <item
+        android:id="@+id/groceryListFragment"
+        android:icon="@drawable/ic_grocery_selector"
+        android:title="Grocery List" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_profile_selector"
+        android:title="Profile" />
+</menu>

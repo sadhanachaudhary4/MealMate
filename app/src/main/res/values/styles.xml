@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your theme here -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary_light</item>
+        <item name="android:background">@color/background</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <!-- Apply Poppins font globally -->
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+</resources>

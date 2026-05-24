@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary color and its shades -->
+    <color name="primary">#1282A2</color>       <!-- Base teal -->
+    <color name="primary_light">#3DA8C4</color> <!-- Lighter teal -->
+    <color name="primary_dark">#0A5F7A</color>  <!-- Darker teal -->
+
+    <!-- Background and accent -->
+    <color name="background">#FFFFFF</color>    <!-- White -->
+    <color name="accent">#E0F7FA</color>       <!-- Very light teal -->
+
+    <!-- Additional accent shades -->
+    <color name="accent_light">#BEE3E8</color>  <!-- Light aqua -->
+    <color name="accent_pale">#DFF4F7</color>   <!-- Pale cyan -->
+
+    <!-- Text colors -->
+    <color name="text_primary">#0A5F7A</color>  <!-- Dark teal for contrast -->
+    <color name="text_white">#FFFFFF</color>    <!-- White for buttons -->
+    <color name="text_subtle">#3DA8C4</color>   <!-- Medium teal for secondary text -->
+    <color name="text_secondary">#3DA8C4</color> <!-- Medium teal for secondary text -->
+
+    <!-- UI effects -->
+    <color name="ripple_color">#33000000</color> <!-- Semi-transparent black for ripple effect -->
+</resources>
